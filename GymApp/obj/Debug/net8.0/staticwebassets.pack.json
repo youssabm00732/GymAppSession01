@@ -1,0 +1,165 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\GymApp.bundle.scp.css",
+      "PackagePath": "staticwebassets\\GymApp.bundle.scp.css"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\css\\AuthStyle.css",
+      "PackagePath": "staticwebassets\\css\\AuthStyle.css"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\css\\style.css",
+      "PackagePath": "staticwebassets\\css\\style.css"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\images\\Ellipse 7.jpg",
+      "PackagePath": "staticwebassets\\images\\Ellipse 7.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\images\\Theo Vance.jpg",
+      "PackagePath": "staticwebassets\\images\\Theo Vance.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\images\\about p1.jpg",
+      "PackagePath": "staticwebassets\\images\\about p1.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\images\\about p2.jpg",
+      "PackagePath": "staticwebassets\\images\\about p2.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\images\\about p3.jpg",
+      "PackagePath": "staticwebassets\\images\\about p3.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\images\\action dots.jpg",
+      "PackagePath": "staticwebassets\\images\\action dots.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\images\\card-header.jpg",
+      "PackagePath": "staticwebassets\\images\\card-header.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\images\\dumbbell.jpg",
+      "PackagePath": "staticwebassets\\images\\dumbbell.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\images\\edit.jpg",
+      "PackagePath": "staticwebassets\\images\\edit.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\images\\facebook-f.jpg",
+      "PackagePath": "staticwebassets\\images\\facebook-f.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\images\\feature icon.jpg",
+      "PackagePath": "staticwebassets\\images\\feature icon.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\images\\icon.jpg",
+      "PackagePath": "staticwebassets\\images\\icon.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\images\\icon.svg",
+      "PackagePath": "staticwebassets\\images\\icon.svg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\images\\info 1.jpg",
+      "PackagePath": "staticwebassets\\images\\info 1.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\images\\line-md_phone-filled.jpg",
+      "PackagePath": "staticwebassets\\images\\line-md_phone-filled.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\images\\logo.jpg",
+      "PackagePath": "staticwebassets\\images\\logo.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\images\\mdi_whatsapp.jpg",
+      "PackagePath": "staticwebassets\\images\\mdi_whatsapp.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\images\\message icon.jpg",
+      "PackagePath": "staticwebassets\\images\\message icon.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\images\\phone icon.jpg",
+      "PackagePath": "staticwebassets\\images\\phone icon.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\images\\search icon.jpg",
+      "PackagePath": "staticwebassets\\images\\search icon.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\images\\star.svg",
+      "PackagePath": "staticwebassets\\images\\star.svg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\images\\twitter.jpg",
+      "PackagePath": "staticwebassets\\images\\twitter.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\images\\why us images.jpg",
+      "PackagePath": "staticwebassets\\images\\why us images.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\images\\why us images.svg",
+      "PackagePath": "staticwebassets\\images\\why us images.svg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\images\\workout 1.jpg",
+      "PackagePath": "staticwebassets\\images\\workout 1.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\images\\workout 2.jpg",
+      "PackagePath": "staticwebassets\\images\\workout 2.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\images\\workout 3.jpg",
+      "PackagePath": "staticwebassets\\images\\workout 3.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\images\\x-circle 1.jpg",
+      "PackagePath": "staticwebassets\\images\\x-circle 1.jpg"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\js\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\js\\jquery.validate.min.js"
+    },
+    {
+      "Id": "D:\\RouteTasks\\MVC\\Session01\\My Study\\GymAppSolution\\GymApp\\wwwroot\\js\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\js\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.GymApp.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.GymApp.props",
+      "PackagePath": "build\\GymApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.GymApp.props",
+      "PackagePath": "buildMultiTargeting\\GymApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.GymApp.props",
+      "PackagePath": "buildTransitive\\GymApp.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
